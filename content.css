@@ -1,0 +1,10 @@
+/*
+ * Shorts判定でブロック対象になったコンテナに適用するスタイル。
+ * DOM要素は削除・非表示にせず、見た目の上書きとクリック無効化のみで対応する。
+ */
+.yt-shorts-blocked {
+  filter: grayscale(1) brightness(0.15) !important;
+  pointer-events: none !important;
+  cursor: default !important;
+  transition: filter 0.15s ease-out;
+}
